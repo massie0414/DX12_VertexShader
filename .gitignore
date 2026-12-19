@@ -1,0 +1,8 @@
+.vs/
+x64/
+obj/
+*.vcxproj.user
+*.suo
+/combined.bmp
+/color.bmp
+/uv.bmp
